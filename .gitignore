@@ -1,0 +1,33 @@
+# Virtual Environments
+academic_env/
+koreader_env/
+metadata_env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+taxonomy_cache/
+temp_pdf_processing/
